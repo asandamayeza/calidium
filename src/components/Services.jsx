@@ -34,12 +34,7 @@ export default function Services({ onSelectService }) {
           >
             Services &amp; Pricing
           </h2>
-          <p
-            className="text-sm font-medium max-w-xl mx-auto leading-relaxed text-center"
-            style={{ color: '#6b4f3a', fontFamily: "'Montserrat', system-ui, sans-serif" }}
-          >
-            Every service performed with precision and artistry. Select a service below to begin booking.
-          </p>
+
         </div>
 
         {/* Category filter */}
